@@ -2,6 +2,8 @@
 
 ## anyenv update
 
+https://github.com/znz/anyenv-update
+
 ```
 mkdir -p $(anyenv root)/plugins
 
